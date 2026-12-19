@@ -1,0 +1,5 @@
+step error 2.7e-04 hbar Gamma/kT=1  max |n_exact-n_rate| = 0.0601
+step error 1.4e-04 hbar Gamma/kT=0.5  max |n_exact-n_rate| = 0.0315
+step error 5.5e-05 hbar Gamma/kT=0.2  max |n_exact-n_rate| = 0.0129
+step error 0.0e+00 hbar Gamma/kT=0.1  max |n_exact-n_rate| = 0.0065
+step error 0.0e+00 hbar Gamma/kT=0.05  max |n_exact-n_rate| = 0.0032

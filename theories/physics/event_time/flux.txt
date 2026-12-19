@@ -1,0 +1,6 @@
+placed-like: M=1000, reject | P1 0.882 mean 10.06 alpha 1.34 p_eff 0.970 KS 0.001
+M=1000 pair loss | P1 0.852 mean 10.05 alpha 1.33 p_eff 0.960 KS 0.001
+M=1000 pair loss, 5% double arrivals | P1 0.858 mean 9.61 alpha 1.33 p_eff 0.961 KS 0.001
+nonuniform loading M=1000: P1 0.842 alpha 1.31 KS vs p=.96 uniform 0.011
+M=100 pair P1 0.647 mean 10.73 alpha 1.25 p_eff 0.863 KS 0.012
+M=100 reject P1 0.884 mean 10.84 alpha 1.39 p_eff 0.968 KS 0.003

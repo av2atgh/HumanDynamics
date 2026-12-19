@@ -1,0 +1,7 @@
+nbar 0 0 weight 1.000 sigma 0.0441 M_eff(jit 2%) 48
+nbar 0.05 0.2 weight 0.980 sigma 0.0606 M_eff(jit 2%) 36
+nbar 0.1 0.5 weight 0.929 sigma 0.0681 M_eff(jit 2%) 32
+ideal: P1 0.8905 P2 0.0237 alpha 1.39
+nbar 0 0 jitter 0.0 | P1 0.837+-0.010  <tau> 9.52+-0.13  alpha 1.41+-0.03  events 653 images/cycle 2.32 double 0.023
+nbar 0.05 0.2 jitter 0.02 | P1 0.823+-0.008  <tau> 9.58+-0.10  alpha 1.39+-0.03  events 725 images/cycle 2.99 double 0.027
+nbar 0.1 0.5 jitter 0.05 | P1 0.819+-0.007  <tau> 9.59+-0.09  alpha 1.37+-0.04  events 741 images/cycle 3.47 double 0.027

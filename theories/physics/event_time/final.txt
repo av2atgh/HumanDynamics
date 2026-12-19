@@ -1,0 +1,8 @@
+6000 cycles, k=0: P1, alpha, mean [0.82  1.401 9.538] [0.006 0.034 0.153]
+W 10 KL 0.0908 events for dlogL=10: 110
+W 12 KL 0.0442 events for dlogL=10: 226
+W 14 KL 0.0235 events for dlogL=10: 425
+W 16 KL 0.0165 events for dlogL=10: 606
+W 18 KL 0.0173 events for dlogL=10: 578
+W 20 KL 0.0227 events for dlogL=10: 441
+W 25 KL 0.0467 events for dlogL=10: 214

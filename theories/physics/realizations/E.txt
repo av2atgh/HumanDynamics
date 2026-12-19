@@ -1,0 +1,9 @@
+L 2 M=100 sig/d=1.7 p=.97 step 1 levels: images 5.6 double 0.006
+L 2 M=100 sig/d=1.7 p=.97 step 2 levels: images 3.0 double 0.013
+L 2 M=100 sig/d=1.7 p=.97 step 4 levels: images 1.8 double 0.028
+L 5 M=100 sig/d=1.7 p=.97 step 1 levels: images 5.6 double 0.009
+L 5 M=100 sig/d=1.7 p=.97 step 2 levels: images 3.0 double 0.019
+L 5 M=100 sig/d=1.7 p=.97 step 4 levels: images 1.8 double 0.039
+L 10 M=100 sig/d=1.7 p=.97 step 1 levels: images 5.6 double 0.010
+L 10 M=100 sig/d=1.7 p=.97 step 2 levels: images 3.0 double 0.022
+L 10 M=100 sig/d=1.7 p=.97 step 4 levels: images 1.8 double 0.044

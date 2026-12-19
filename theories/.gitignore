@@ -1,0 +1,15 @@
+# raw and derived data: see README.md for sources
+data/
+# LaTeX
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
+*.synctex.gz
+*Notes.bib
+# code
+__pycache__/
+code/q
+code/q2
+.DS_Store

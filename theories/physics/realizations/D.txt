@@ -1,0 +1,3 @@
+Rb87 speed 1 [(np.float64(0.3938), np.float64(0.0332)), (np.float64(0.392), np.float64(0.0325)), (np.float64(0.3925), np.float64(0.0325))]
+Rb87 speed 10 [(np.float64(0.3273), np.float64(0.0394)), (np.float64(0.326), np.float64(0.0389)), (np.float64(0.3256), np.float64(0.0391))]
+Rb87 speed 100 [(np.float64(0.2395), np.float64(0.0516)), (np.float64(0.2384), np.float64(0.051)), (np.float64(0.2392), np.float64(0.0501))]

@@ -1,0 +1,5 @@
+perfect release, loss .003 | target p 0.970 P1 0.889 mean 9.95 alpha 1.37 p_eff 0.969 KS 0.001
+perfect release, loss .01 | target p 0.900 P1 0.722 mean 9.96 alpha 1.27 p_eff 0.901 KS 0.002
+real release, operator (loss .001) | target p 0.970 P1 0.820 mean 9.69 alpha 1.41 p_eff 0.946 KS 0.008
+real release, loss .003 only | target p 0.970 P1 0.820 mean 9.68 alpha 1.39 p_eff 0.946 KS 0.006
+real release, loss .001 only | target p 0.990 P1 0.870 mean 9.64 alpha 1.40 p_eff 0.963 KS 0.007

@@ -1,0 +1,30 @@
+speed 10.0
+  occupied (0,) max P(highest out, others in) 0.99961  P(exactly one out) 0.99961 at lnU/Uc 0.610
+  occupied (0, 1) max P(highest out, others in) 0.99917  P(exactly one out) 0.99917 at lnU/Uc 1.160
+  occupied (0, 1, 2) max P(highest out, others in) 0.99909  P(exactly one out) 0.99916 at lnU/Uc 1.590
+  occupied (0, 1, 2, 3) max P(highest out, others in) 0.99892  P(exactly one out) 0.99910 at lnU/Uc 1.940
+  occupied (0, 1, 2, 3, 4) max P(highest out, others in) 0.99867  P(exactly one out) 0.99898 at lnU/Uc 2.240
+  occupied (0, 1, 2, 3, 4, 5) max P(highest out, others in) 0.99836  P(exactly one out) 0.99880 at lnU/Uc 2.510
+  occupied (0, 1, 2, 5) max P(highest out, others in) 0.99951  P(exactly one out) 0.99953 at lnU/Uc 2.480
+  occupied (0, 2) max P(highest out, others in) 0.99993  P(exactly one out) 1.00000 at lnU/Uc 1.510
+  occupied (1, 3) max P(highest out, others in) 0.99981  P(exactly one out) 0.99998 at lnU/Uc 1.820
+speed 30.0
+  occupied (0,) max P(highest out, others in) 0.89110  P(exactly one out) 0.89110 at lnU/Uc 0.620
+  occupied (0, 1) max P(highest out, others in) 0.99775  P(exactly one out) 0.99775 at lnU/Uc 1.070
+  occupied (0, 1, 2) max P(highest out, others in) 0.99714  P(exactly one out) 0.99721 at lnU/Uc 1.520
+  occupied (0, 1, 2, 3) max P(highest out, others in) 0.99735  P(exactly one out) 0.99753 at lnU/Uc 1.880
+  occupied (0, 1, 2, 3, 4) max P(highest out, others in) 0.99693  P(exactly one out) 0.99724 at lnU/Uc 2.180
+  occupied (0, 1, 2, 3, 4, 5) max P(highest out, others in) 0.99674  P(exactly one out) 0.99718 at lnU/Uc 2.450
+  occupied (0, 1, 2, 5) max P(highest out, others in) 0.99951  P(exactly one out) 0.99953 at lnU/Uc 2.420
+  occupied (0, 2) max P(highest out, others in) 0.99993  P(exactly one out) 1.00000 at lnU/Uc 1.430
+  occupied (1, 3) max P(highest out, others in) 0.99981  P(exactly one out) 0.99998 at lnU/Uc 1.790
+speed 100.0
+  occupied (0,) max P(highest out, others in) 0.20229  P(exactly one out) 0.20229 at lnU/Uc 0.700
+  occupied (0, 1) max P(highest out, others in) 0.98852  P(exactly one out) 0.98852 at lnU/Uc 0.900
+  occupied (0, 1, 2) max P(highest out, others in) 0.99056  P(exactly one out) 0.99064 at lnU/Uc 1.400
+  occupied (0, 1, 2, 3) max P(highest out, others in) 0.98755  P(exactly one out) 0.98776 at lnU/Uc 1.800
+  occupied (0, 1, 2, 3, 4) max P(highest out, others in) 0.98755  P(exactly one out) 0.98788 at lnU/Uc 2.100
+  occupied (0, 1, 2, 3, 4, 5) max P(highest out, others in) 0.98576  P(exactly one out) 0.98624 at lnU/Uc 2.400
+  occupied (0, 1, 2, 5) max P(highest out, others in) 0.99947  P(exactly one out) 0.99949 at lnU/Uc 2.300
+  occupied (0, 2) max P(highest out, others in) 0.99993  P(exactly one out) 1.00000 at lnU/Uc 1.300
+  occupied (1, 3) max P(highest out, others in) 0.99980  P(exactly one out) 0.99998 at lnU/Uc 1.700

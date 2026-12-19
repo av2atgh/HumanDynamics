@@ -1,0 +1,4 @@
+# ['Cs133', '3', '10', '1'] Uc/kB uK 1.329 E-E0 (kHz) [0.] ImE/hb [0.]
+state 0 mean lnU*/Uc 0.2638 sd 0.0351 left 1.2e-28
+2<y2>,2<z2>: [0.7] [0.7] 2<E-like> x rms um [0.076]
+time 81.29653310775757

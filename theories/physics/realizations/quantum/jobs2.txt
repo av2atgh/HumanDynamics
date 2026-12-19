@@ -1,0 +1,4 @@
+q3d.py Rb87 0.1526 10 1
+q3d.py Rb87 3 30 4
+q3d.py Rb87 3 30 3 10 py=1,pz=-1
+q3d.py Rb87 3 30 3 10 py=-1,pz=1

@@ -1,0 +1,13 @@
+S=0 /Hz (-inf dBc/Hz) Sx=0 m2/Hz mean 0.2598 sd 0.0397
+S=1e-10 /Hz (-100 dBc/Hz) Sx=0 m2/Hz mean 0.2606 sd 0.0419
+S=1e-09 /Hz (-90 dBc/Hz) Sx=0 m2/Hz mean 0.2679 sd 0.0585
+S=1e-08 /Hz (-80 dBc/Hz) Sx=0 m2/Hz mean 0.3389 sd 0.1421
+S=1e-07 /Hz (-70 dBc/Hz) Sx=0 m2/Hz mean 0.7940 sd 0.2411
+S=0 /Hz (-inf dBc/Hz) Sx=1e-24 m2/Hz mean 0.2601 sd 0.0405
+S=0 /Hz (-inf dBc/Hz) Sx=1e-22 m2/Hz mean 0.2917 sd 0.0907
+S=0 /Hz (-inf dBc/Hz) Sx=1e-20 m2/Hz mean 1.0833 sd 0.1538
+dt/2 check mean 0.2602 sd 0.0397
+speed 100: 0.1467 0.0556
+RIN -120 dBc/Hz: energy e-fold rate at 1 mK 0.149 /s (nu_r=123 kHz)
+RIN -110 dBc/Hz: energy e-fold rate at 1 mK 1.49 /s (nu_r=123 kHz)
+RIN -100 dBc/Hz: energy e-fold rate at 1 mK 14.9 /s (nu_r=123 kHz)

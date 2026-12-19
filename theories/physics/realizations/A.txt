@@ -1,0 +1,10 @@
+A. tweezer array: spread sigma of ln U* (tilted ramp, 10 e-folds/s)
+Rb87 w=0.8um B=1T/m Uc/kB=0.44 uK  hw/Uc=0.28 | ground-state lnU*/Uc=0.498
+    nbar=(0,0): sig=0.0576 (weight 1.00); nbar=(0.05,0.2): sig=0.0944 (weight 1.00); nbar=(0.2,1): sig=0.1526 (weight 0.87)
+Rb87 w=0.8um B=3T/m Uc/kB=1.33 uK  hw/Uc=0.16 | ground-state lnU*/Uc=0.327
+    nbar=(0,0): sig=0.0394 (weight 1.00); nbar=(0.05,0.2): sig=0.0630 (weight 1.00); nbar=(0.2,1): sig=0.1019 (weight 0.87)
+Cs133 w=0.8um B=3T/m Uc/kB=1.33 uK  hw/Uc=0.13 | ground-state lnU*/Uc=0.264
+    nbar=(0,0): sig=0.0360 (weight 1.00); nbar=(0.05,0.2): sig=0.0555 (weight 1.00); nbar=(0.2,1): sig=0.0882 (weight 0.87)
+Li6 w=0.8um B=3T/m Uc/kB=1.33 uK  hw/Uc=0.62 | ground-state lnU*/Uc=1.054
+    nbar=(0,0): sig=0.0602 (weight 1.00); nbar=(0.05,0.2): sig=0.1374 (weight 1.00); nbar=(0.2,1): sig=0.2401 (weight 0.87)
+no tilt, thermal atom, harmonic: s*=(E/U)^2 -> sd ln s* = 1.256875597421203 per ln U:  0.6284377987106015

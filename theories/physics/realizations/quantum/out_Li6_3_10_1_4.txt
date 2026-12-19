@@ -1,0 +1,4 @@
+# ['Li6', '3', '10', '1', '4'] Uc/kB uK 1.329 E-E0 (kHz) [0.] ImE/hb [-0.]
+state 0 mean lnU*/Uc 1.0204 sd 0.0609 left 2.3e-29
+2<y2>,2<z2>: [0.5] [0.6] 2<E-like> x rms um [0.145]
+time 291.2609043121338

@@ -1,0 +1,69 @@
+2010 persons 13260 episodes 257193 alone 0.37 joint 0.45
+2011 persons 12479 episodes 234358 alone 0.37 joint 0.44
+2012 persons 12443 episodes 230920 alone 0.37 joint 0.44
+2013 persons 11385 episodes 215576 alone 0.37 joint 0.44
+2014 persons 11592 episodes 223249 alone 0.38 joint 0.43
+2015 persons 10905 episodes 214429 alone 0.38 joint 0.43
+2016 persons 10493 episodes 207213 alone 0.39 joint 0.42
+2017 persons 10223 episodes 199894 alone 0.38 joint 0.43
+2018 persons 9593 episodes 184103 alone 0.39 joint 0.42
+2019 persons 9435 episodes 182980 alone 0.40 joint 0.41
+== joint with anyone
+all                             persons  60523  mean ln(joint/alone) +0.244 (0.003)   P(longer)-P(shorter) +0.180 (0.003)
+all                    <=3 h    persons  33301  mean ln(joint/alone) +0.190 (0.005)   P(longer)-P(shorter) +0.126 (0.004)
+eating                          persons  27028  mean ln(joint/alone) +0.450 (0.006)   P(longer)-P(shorter) +0.386 (0.005)
+eating                 <=3 h    persons   4670  mean ln(joint/alone) +0.503 (0.016)   P(longer)-P(shorter) +0.396 (0.012)
+television                      persons  15326  mean ln(joint/alone) +0.171 (0.007)   P(longer)-P(shorter) +0.144 (0.006)
+television             <=3 h    persons   7061  mean ln(joint/alone) +0.170 (0.011)   P(longer)-P(shorter) +0.156 (0.010)
+housework                       persons  15967  mean ln(joint/alone) +0.130 (0.008)   P(longer)-P(shorter) +0.075 (0.006)
+housework              <=3 h    persons   6644  mean ln(joint/alone) +0.092 (0.014)   P(longer)-P(shorter) +0.056 (0.010)
+food prep.                      persons  11092  mean ln(joint/alone) +0.118 (0.010)   P(longer)-P(shorter) +0.063 (0.007)
+food prep.             <=3 h    persons   3842  mean ln(joint/alone) +0.044 (0.019)   P(longer)-P(shorter) +0.028 (0.014)
+shopping                        persons   1926  mean ln(joint/alone) +0.331 (0.026)   P(longer)-P(shorter) +0.200 (0.019)
+shopping               <=3 h    persons    967  mean ln(joint/alone) +0.382 (0.036)   P(longer)-P(shorter) +0.232 (0.027)
+work                            persons   5728  mean ln(joint/alone) +0.776 (0.019)   P(longer)-P(shorter) +0.354 (0.010)
+work                   <=3 h    persons   2984  mean ln(joint/alone) +0.644 (0.026)   P(longer)-P(shorter) +0.268 (0.015)
+travel                          persons  18946  mean ln(joint/alone) +0.032 (0.006)   P(longer)-P(shorter) +0.022 (0.005)
+travel                 <=3 h    persons  15191  mean ln(joint/alone) +0.076 (0.007)   P(longer)-P(shorter) +0.054 (0.005)
+leisure                         persons  19503  mean ln(joint/alone) +0.150 (0.006)   P(longer)-P(shorter) +0.125 (0.006)
+leisure                <=3 h    persons   8859  mean ln(joint/alone) +0.151 (0.010)   P(longer)-P(shorter) +0.133 (0.009)
+socializing/relaxing            persons  19165  mean ln(joint/alone) +0.144 (0.006)   P(longer)-P(shorter) +0.122 (0.006)
+socializing/relaxing   <=3 h    persons   8657  mean ln(joint/alone) +0.141 (0.010)   P(longer)-P(shorter) +0.128 (0.009)
+sports                          persons    292  mean ln(joint/alone) +0.302 (0.058)   P(longer)-P(shorter) +0.277 (0.049)
+sports                 <=3 h    persons    132  mean ln(joint/alone) +0.449 (0.085)   P(longer)-P(shorter) +0.333 (0.069)
+== joint without children
+all                             persons  44337  mean ln(joint/alone) +0.307 (0.004)   P(longer)-P(shorter) +0.221 (0.003)
+all                    <=3 h    persons  21801  mean ln(joint/alone) +0.281 (0.007)   P(longer)-P(shorter) +0.182 (0.005)
+eating                          persons  19162  mean ln(joint/alone) +0.488 (0.006)   P(longer)-P(shorter) +0.417 (0.006)
+eating                 <=3 h    persons   3478  mean ln(joint/alone) +0.510 (0.018)   P(longer)-P(shorter) +0.401 (0.014)
+television                      persons  11002  mean ln(joint/alone) +0.180 (0.009)   P(longer)-P(shorter) +0.158 (0.008)
+television             <=3 h    persons   4735  mean ln(joint/alone) +0.180 (0.014)   P(longer)-P(shorter) +0.175 (0.012)
+housework                       persons   9304  mean ln(joint/alone) +0.166 (0.011)   P(longer)-P(shorter) +0.102 (0.008)
+housework              <=3 h    persons   3632  mean ln(joint/alone) +0.151 (0.020)   P(longer)-P(shorter) +0.102 (0.014)
+food prep.                      persons   5927  mean ln(joint/alone) +0.177 (0.014)   P(longer)-P(shorter) +0.107 (0.011)
+food prep.             <=3 h    persons   1792  mean ln(joint/alone) +0.131 (0.029)   P(longer)-P(shorter) +0.106 (0.021)
+shopping                        persons   1241  mean ln(joint/alone) +0.332 (0.032)   P(longer)-P(shorter) +0.201 (0.023)
+shopping               <=3 h    persons    655  mean ln(joint/alone) +0.401 (0.044)   P(longer)-P(shorter) +0.247 (0.032)
+work                            persons   5133  mean ln(joint/alone) +0.880 (0.020)   P(longer)-P(shorter) +0.399 (0.010)
+work                   <=3 h    persons   2633  mean ln(joint/alone) +0.727 (0.028)   P(longer)-P(shorter) +0.304 (0.016)
+travel                          persons  10738  mean ln(joint/alone) +0.073 (0.009)   P(longer)-P(shorter) +0.044 (0.007)
+travel                 <=3 h    persons   7832  mean ln(joint/alone) +0.163 (0.011)   P(longer)-P(shorter) +0.109 (0.008)
+leisure                         persons  14365  mean ln(joint/alone) +0.151 (0.008)   P(longer)-P(shorter) +0.130 (0.007)
+leisure                <=3 h    persons   6128  mean ln(joint/alone) +0.160 (0.012)   P(longer)-P(shorter) +0.144 (0.011)
+socializing/relaxing            persons  14076  mean ln(joint/alone) +0.145 (0.008)   P(longer)-P(shorter) +0.128 (0.007)
+socializing/relaxing   <=3 h    persons   5964  mean ln(joint/alone) +0.149 (0.012)   P(longer)-P(shorter) +0.140 (0.011)
+sports                          persons    237  mean ln(joint/alone) +0.292 (0.067)   P(longer)-P(shorter) +0.269 (0.055)
+sports                 <=3 h    persons    105  mean ln(joint/alone) +0.430 (0.099)   P(longer)-P(shorter) +0.274 (0.079)
+== model: mean duration of the interacting task, pair vs single
+L=2 p=0.8 single 4.04 pair 1.90 ln ratio -0.75
+L=2 p=0.9 single 6.39 pair 2.42 ln ratio -0.97
+L=2 p=0.97 single 15.54 pair 3.84 ln ratio -1.40
+L=2 p=0.99 single 37.00 pair 5.25 ln ratio -1.95
+L=3 p=0.8 single 3.01 pair 1.32 ln ratio -0.82
+L=3 p=0.9 single 4.77 pair 1.48 ln ratio -1.17
+L=3 p=0.97 single 11.53 pair 1.83 ln ratio -1.84
+L=3 p=0.99 single 28.31 pair 2.10 ln ratio -2.60
+L=5 p=0.8 single 2.49 pair 1.10 ln ratio -0.81
+L=5 p=0.9 single 3.90 pair 1.14 ln ratio -1.23
+L=5 p=0.97 single 9.52 pair 1.22 ln ratio -2.06
+L=5 p=0.99 single 22.78 pair 1.33 ln ratio -2.84

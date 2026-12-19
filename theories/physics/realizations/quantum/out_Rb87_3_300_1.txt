@@ -1,0 +1,4 @@
+# ['Rb87', '3', '300', '1'] Uc/kB uK 1.329 E-E0 (kHz) [0.] ImE/hb [-0.]
+state 0 mean lnU*/Uc 0.1181 sd 0.0711 left 7.7e-10
+2<y2>,2<z2>: [0.7] [0.7] 2<E-like> x rms um [0.085]
+time 2.8036952018737793

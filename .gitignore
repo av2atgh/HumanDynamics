@@ -1,0 +1,13 @@
+__pycache__/
+mc
+*.aux
+*.log
+*.out
+*.bbl
+*.blg
+*Notes.bib
+noisy
+sim_*.txt
+virt_*.npy
+theories/physics/event_time/event
+theories/data/

@@ -1,0 +1,10 @@
+base P1 0.818 mean 9.68 alpha 1.40 p_eff 0.945 KS 0.006 ramps 1.84 double 0.030
+tail fraction >500 0.0032
+6000 cycles P1, alpha [0.82  1.404] [0.007 0.029]
+ratio 5 p_eff 0.929
+ratio 30 p_eff 0.955
+W 12 events for dlogL=10: 230
+W 14 events for dlogL=10: 424
+W 16 events for dlogL=10: 579
+W 18 events for dlogL=10: 534
+W 20 events for dlogL=10: 405
