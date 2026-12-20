@@ -10,3 +10,7 @@
     trap (`single_trap.py`, `quantum/fermions.py`), quantum dot (`dot.py`, `quantum/dotq.py`).
 
 `theories/physics/event_time/`: independent escape in event time and simulated experiment. `event.c` (`cc -O2 -o event event.c -lm`) and `run.sh`: independent escape in event time; `expt2.py`, `final.py`: simulated experiment with images between ramps; `stream.py`: the version in the manuscript, loaded by a dilute stream of atoms; `flux.py`: the same with an ideal release; `loss.py`, `final_loss.py`: earlier version with placed atoms and background-gas loss; `an.py`, `kl.py`: analysis. `figures.py` reads `expt_stream.npy` and `ev_*.txt` from here.
+
+## License
+
+The code and results are under the MIT license (`LICENSE`). The manuscript and its figures are not covered by it.
