@@ -1,20 +1,37 @@
-\documentclass[aps,pre,twocolumn,superscriptaddress,floatfix,nofootinbib]{revtex4-2}
-\usepackage{amsmath,amssymb}
-\usepackage{graphicx}
-\usepackage{booktabs}
-\usepackage[colorlinks=true,allcolors=blue]{hyperref}
-\raggedbottom
+\documentclass[a4paper,fleqn]{cas-sc}
+\usepackage[numbers,sort&compress]{natbib}
+\hypersetup{allcolors=blue}
+\renewcommand{\topfraction}{0.9}
+\renewcommand{\textfraction}{0.07}
+\renewcommand{\floatpagefraction}{0.85}
 \begin{document}
+\let\WriteBookmarks\relax
+\let\printorcid\relax
+\ExplSyntaxOn
+\cs_set:Npn \__first_footerline: { \group_begin: \small \sffamily \__short_authors: :~ { \rmfamily \itshape Preprint~submitted~to~Physica~A } \group_end: }
+\ExplSyntaxOff
 
-\title{Tests of theories of human dynamics beyond heavy-tailed distributions}
+\shorttitle{Tests of theories of human dynamics}
+\shortauthors{A. Vazquez}
+
+\title[mode=title]{Tests of theories of human dynamics beyond heavy-tailed distributions}
 
 \author{Alexei Vazquez}
-\email{alexei@nodeslinks.com}
-\affiliation{Nodes \& Links Ltd, Salisbury House, Station Road, Cambridge, CB1 2LA, UK}
+\ead{alexei@nodeslinks.com}
+\affiliation{organization={Nodes \& Links Ltd},addressline={Salisbury House, Station Road},city={Cambridge},postcode={CB1 2LA},country={UK}}
 
 \begin{abstract}
 The heavy-tailed distributions of human activity have been attributed to priority queues, heterogeneous or changing rates, interactions and the cost of effort, usually from a fit. Several theories fit the same distribution. We show that one physical system, an array of optical traps, has the same power law with and without priorities, and a shared law does not imply a shared mechanism. We replace fits by two tests on which the theories disagree: the division of the sum of two consecutive durations, and the interference between waiting tasks. In physical activity, a fixed rate and a fixed sensitivity to effort per person are excluded. A list of tasks that compete only with each other for one or a few servers is excluded for the review of software and disfavored for e-mail. Time diaries disfavor interactions with independent decisions to stop. Rates that change in time remain compatible with activity, e-mail and software, but their origin is not determined. A claim of mechanism requires data on the tasks that were waiting.
 \end{abstract}
+
+\begin{keywords}
+human dynamics \sep
+heavy-tailed distributions \sep
+priority queues \sep
+heterogeneous rates \sep
+duration dependence \sep
+mechanism identification
+\end{keywords}
 
 \maketitle
 
@@ -24,11 +41,12 @@ Human actions are not evenly distributed in time. The times between consecutive 
 
 The explanations have been supported mostly by fits to the distribution, and contested by other fits \cite{stouffer2005}. Two recent studies follow the same approach. One finds that heterogeneous rates reproduce the distributions for the diffusion of molecules and the activity of e-mail users, and concludes that priorities are not required \cite{moller2026}. The other reports a law for the duration of physical activity and attributes it to limited time and increasing perceived effort \cite{chastin2026}. It sets aside priority queues because their parameters are not measurable, and mixtures of constant rates because they are not plausible psychologically. The alternatives were judged by their plausibility and not compared with the data. The two studies are mutually inconsistent: the second rejects the constant rates on which the first is based.
 
-\begin{figure*}
+\begin{figure}
+\centering
 \includegraphics[width=\textwidth]{figs/fig1.pdf}
 \caption{Several theories fit the same distribution. Symbols: distribution of the duration $t$ of (a) inactive and (b) active bouts in the NHANES hip cohort, from the data deposited with Ref.~\cite{chastin2026}. Lines: least-squares fits on a logarithmic scale of Eq.~(\ref{eq:law}) with the published exponent of this cohort, $\gamma=1.96$; of mixtures of constant rates, with weight $1/\lambda$ between two limits in (a) and a gamma distribution in (b); and of a power law with an exponential cutoff.}
 \label{fig:fits}
-\end{figure*}
+\end{figure}
 
 Which theories are plausible for a given dataset, and which are not? The distribution does not answer this question when several theories reproduce it. We therefore look for quantities on which the theories disagree. Three requirements are imposed. All the relevant theories are considered. A test is applied only if it separates the theories on synthetic data, where the mechanism is known. And more than one theory is allowed to survive.
 
@@ -46,18 +64,18 @@ We consider the theories in Table~\ref{tab:theories}. They are not mutually excl
 \begin{table}[t]
 \caption{Theories of human dynamics and the origin of the broad distribution in each.}
 \label{tab:theories}
-\begin{ruledtabular}
-\begin{tabular}{lp{0.62\columnwidth}}
+\begin{tabular}{ll}
+\toprule
 Theory & Origin of the broad distribution\\
-\colrule
+\midrule
 Priority queue & Order of execution of the tasks in a list \cite{barabasi2005,vazquez2005,cobham1954}\\
 Interaction & Tasks that require the participation of two or more individuals \cite{oliveira2009,vazquez2026}\\
 Fixed rates & Differences between individuals or tasks\\
 Changing rates & Daily cycles and sessions \cite{malmgren2008}, or random changes \cite{moller2026}\\
 Memory & Dependence on the previous events \cite{goh2008,karsai2018}\\
 Effort & Stopping rate that increases with the duration \cite{chastin2026}\\
+\bottomrule
 \end{tabular}
-\end{ruledtabular}
 \end{table}
 
 \textit{Priority queue.} An individual has a list of $L$ tasks with random priorities. The task with the highest priority is executed with probability $p$, and a random task otherwise. A new task takes its place. For $L=2$ the exact solution \cite{vazquez2005} is a mixture of processes of constant rate $\lambda$,
@@ -71,11 +89,12 @@ for $\tau\geq2$, which gives $\alpha=1$ up to a cutoff that diverges when $p\to1
 
 \textit{Rates.} A mixture of constant rates with weight $1/\lambda$ gives $\alpha=1$, whatever the origin of the rates. It follows from Eq.~(\ref{eq:queue}) that a priority queue and a population with heterogeneous rates can have the same distribution.
 
-\begin{figure*}
+\begin{figure}
+\centering
 \includegraphics[width=\textwidth]{figs/fig_traps.pdf}
-\caption{One array of traps, two mechanisms, the same law. (a) Independent escape: the depths are constant and each atom escapes at a rate $\lambda_j$ set by its trap. (b) Priority queue: the depths (gray) are lowered together (black) until one atom is released. The atom in the shallowest occupied trap leaves with probability $p$ and a random one with probability $1-p$. A new atom then lands in a random empty trap. (c) Waiting-time distribution for independent escape, Eq.~(\ref{eq:trap}), for three widths $W$ of the distribution of depths. (d) Waiting-time distribution of the priority queue with $p=0.999$. Lines are exact results and symbols are simulations. For $L=1$ all the waiting times are equal to one cycle.}
+\caption{One array of traps, two mechanisms, the same law. (a) Independent escape: the depths are constant and each atom escapes at a rate $\lambda_j$ set by its trap. (b) Priority queue: the depths (gray) are lowered together (black) until one atom is released. The atom in the shallowest occupied trap leaves with probability $p$ and a random one with probability $1-p$. A new atom then lands in a random empty trap. (c) Waiting-time distribution for independent escape, Eq.~(\ref{eq:trap}), for three widths $W$ of the distribution of depths. (d) Waiting-time distribution of the priority queue with $p=0.999$. Lines are exact results and symbols are simulations. For $L=1$ all the waiting times are equal to one cycle. The schematics in (a) and (b) were drawn by code written with the assistance of Claude Opus 5.5 (Anthropic).}
 \label{fig:traps}
-\end{figure*}
+\end{figure}
 
 \textit{Effort.} In Ref.~\cite{chastin2026} the stopping rate of a bout of activity or inactivity increases with its duration $t$ as $\lambda\gamma t^{\gamma-1}$, with $\gamma>1$, where $\lambda$ is the sensitivity to effort. If $\lambda$ has a gamma distribution of shape $r$ and mean $k$, the probability to continue beyond $t$ is
 \begin{equation}
@@ -199,11 +218,12 @@ With priorities, tasks are delayed by those of higher priority. Let $n_+$ and $n
 
 We measure the interference with the probability $y$ that a task is executed within a time $H$ of its arrival. The relative change of $y$ is $\beta$ per unit of $\ln(1+n)$, and $\beta_\pm$ per additional task of higher or lower priority. They are obtained by linear regression with fixed effects, described in Appendix~\ref{app:est}. The estimates have a positive bias, because a task that is not executed contributes to the $n$ of the following ones in the same period. A rate of execution that changes from day to day has the opposite effect, because tasks accumulate on slow days. The estimates are therefore not compared with zero but with their values in synthetic data that have the same arrivals.
 
-\begin{figure*}
+\begin{figure}
+\centering
 \includegraphics[width=\textwidth]{figs/fig2.pdf}
 \caption{Division of pairs of consecutive durations, Eq.~(\ref{eq:D}). Theories: (a) constant stopping rates, including the priority queue, and (b) stopping rates that increase with effort, with $\gamma=1.86$ and $t^*$ in minutes. The dashed line is the limit $D_0$ of Eq.~(\ref{eq:D0}). Data: (c) active and (d) inactive bouts of adults in NHANES. Filled black symbols are consecutive bouts. The others are obtained after permutations of the bouts of each person within the same day and hour, within the same hour of any day, and without restriction. Error bars are standard deviations from resampling persons. Only bins with sufficient pairs are shown.}
 \label{fig:split}
-\end{figure*}
+\end{figure}
 
 \section{Data}
 \label{sec:data}
@@ -215,6 +235,8 @@ We measure the interference with the probability $y$ that a task is executed wit
 \textit{Pull requests.} A pull request is a proposal to modify a software project, which has to be reviewed by its maintainers. The requests that wait at any time are public. We use the projects sampled from Ref.~\cite{li2025} with sufficient activity: 24\,747 requests opened by humans in 31 projects, from May to September of 2024 and 2025. A request is executed at the first action of a maintainer other than its author. Drafts are excluded. The size of the request, the status of its author and the number of requests of the author earlier in the period are known at its opening, and integrators prioritize with attributes of this type \cite{vanderveen2015}. We combine them in a score that predicts a fast response, fitted on projects different from the one where it is used.
 
 For e-mail and pull requests time is measured in operational hours. The hours of the week are weighted by the average activity of the employee or project, and the weight is one in the 40 most active hours.
+
+\textit{Code.} The code for the analysis, the simulations and the figures was written and run with the assistance of Claude Opus 5.5 (Anthropic), used through Claude Code. The figures are generated by this code from the data and the simulations. The code is available at Ref.~\cite{code}.
 
 \section{Physical activity}
 \label{sec:activity}
@@ -235,11 +257,12 @@ Constant rates drawn anew for each bout, and the priority queue, also approach t
 
 The result for active bouts does not depend on the threshold. With 760 counts $D(s)$ is almost unchanged. With 100 counts, which separates sedentary from any other behavior, it increases more slowly but is not below one. The only values below one, at $s\leq4$~min, differ from it by less than one percent. Merging active bouts separated by one or two minutes does not reduce $D$ below one either.
 
-\begin{figure*}
+\begin{figure}
+\centering
 \includegraphics[width=\textwidth]{figs/fig3.pdf}
 \caption{Interference between waiting tasks. Relative change $\beta$ of the probability of execution within $H$ operational hours, for (a) e-mail and (b),(c) pull requests, and (d) relative change per waiting request of higher ($\beta_+$) and lower ($\beta_-$) score. The data ($\bigcirc$, gray band) are compared with synthetic data that have the same arrivals: independent execution ($\square$), at the observed rates or with an additional common factor that changes daily; open lists with $L_0$ unrecorded tasks ($\triangle$); and closed lists ($\Diamond$), for e-mail with priorities and a fraction $f$ of messages that require a reply. The capacity of each list is the smallest one simulated with a probability of execution equal to or above that of the data, which favors a small interference. Error bars are standard errors clustered by employee or project for the data, and standard deviations between realizations for the synthetic data.}
 \label{fig:interf}
-\end{figure*}
+\end{figure}
 
 \section{E-mail and pull requests}
 \label{sec:lists}
@@ -266,13 +289,13 @@ The variation can be measured without the interference. A common factor correlat
 
 To verify that these conclusions do not depend on the parameters chosen, we scanned the parameters of each theory and compared $y$, $\beta$ and $C_0$ at $H=2$ and 8~h with the data (Appendix~\ref{app:syn}). Independent execution with daily variation is the only theory that follows all of them, for $\sigma\approx0.7$. Closed lists with up to three servers are far from the data for all the parameters. Closed lists with more servers and open lists reproduce $\beta$ at $H=2$~h, but not $y$ and $\beta$ together at $H=8$~h. These discrepancies are of two to four standard errors and depend on the assumed distribution of the service times, and we do not consider them an exclusion.
 
-\begin{table*}
+\begin{table}
 \caption{Status of the theories: excluded ($\times$), compatible ($\checkmark$), or undecided (?) because the data or the test do not have the required information. Closed lists are executed in random order or by priority. The fixed rate and the sensitivity to effort are defined per person for physical activity; the fixed rate is defined per correspondent for e-mail and per request for pull requests. Empty entries were not considered.}
 \label{tab:status}
-\begin{ruledtabular}
 \begin{tabular}{lccccc}
+\toprule
 Theory & Inactive bouts & Active bouts & E-mail & Pull requests & Time diaries\\
-\colrule
+\midrule
 Closed list, one server & ? & ? & disfavored & $\times$ & \\
 Closed list, many servers & & & & ? & \\
 Open list, priorities & ? & ? & $\checkmark$ & disfavored & \\
@@ -281,9 +304,9 @@ Independent execution, changing rates & $\checkmark$ & $\checkmark$ & $\checkmar
 Effort, fixed sensitivity & $\times$ & $\times$ & & & \\
 Effort, sensitivity changing between bouts & $\times$ & $\checkmark$ (small $t^*$) & & & \\
 Interaction, independent stops & ? & ? & ? & ? & disfavored\\
+\bottomrule
 \end{tabular}
-\end{ruledtabular}
-\end{table*}
+\end{table}
 
 \section{Joint activities}
 \label{sec:diaries}
@@ -293,7 +316,8 @@ The datasets above do not record with whom an activity is performed. The America
 In the model of interacting individuals \cite{oliveira2009} a joint activity continues only while both select it. It stops when either stops, and is therefore shorter than the same activity performed alone. In simulations the mean duration of the common task is reduced by a factor of two or more for all the parameters considered (Appendix~\ref{app:syn}). We test this prediction with participants that report the same activity twice in the day, once alone and once with others. The comparison is within the same person, day and type of activity.
 
 \begin{figure}
-\includegraphics[width=\columnwidth]{figs/fig_diaries.pdf}
+\centering
+\includegraphics[width=3.4in]{figs/fig_diaries.pdf}
 \caption{Duration of joint activities. Mean logarithm of the ratio between the durations of the same activity performed with others and alone, by the same person on the same day. Filled symbols include all joint activities and empty symbols those without children. Standard errors are smaller than the symbols in most cases. The band is the range of the logarithm of the ratio of mean durations for an interacting pair and for a single individual, for the parameters in Appendix~\ref{app:syn}.}
 \label{fig:diaries}
 \end{figure}
@@ -317,17 +341,8 @@ The scientific method requires that a hypothesis is confronted with its alternat
 
 Heavy-tailed distributions are the observation to be explained and not evidence for the explanation. The two tests introduced here separate theories with the same distribution. They exclude fixed rates and fixed sensitivities to effort in physical activity, and closed lists with one or a few servers in the review of software. They disfavor closed lists in e-mail. Time diaries disfavor interactions in which each individual decides independently when to stop. The tests do not single out one mechanism in any of the datasets. Claims of a unique mechanism of human dynamics, based on priorities, on rates or on effort, are at present not justified by data of this type.
 
-\begin{acknowledgments}
-Nodes \& Links Ltd provided support in the form of salary for Alexei Vazquez but did not have any additional role in the conceptualization of the study, the analysis, the decision to publish or the preparation of the manuscript.
-\end{acknowledgments}
-
-\section*{AI Use Disclosure}
-Claude Opus 5.5 (Anthropic), used through Claude Code, assisted in the derivation of the equations, the writing of the code, the simulations and data analysis, the preparation of the figures, the literature search, and the drafting of the manuscript. The author defined the question and the argument, directed the work, and takes full responsibility for the content.
-
-\section*{Data availability}
-The physical activity data are available from NHANES, and the distributions in Fig.~\ref{fig:fits} from the deposit of Ref.~\cite{chastin2026}. The Enron corpus, the pull requests and the American Time Use Survey are public. The code is available at Ref.~\cite{code}.
-
 \appendix
+\makeatletter\renewcommand{\@seccntformat}[1]{Appendix~\csname the#1\endcsname.\enspace}\makeatother
 
 \section{Estimation of the interference}
 \label{app:est}
@@ -357,7 +372,8 @@ The scan for pull requests covers $\sigma$ from 0 to 1 for independent execution
 \label{app:traps}
 
 \begin{figure}
-\includegraphics[width=\columnwidth]{figs/fig_release.pdf}
+\centering
+\includegraphics[width=3.4in]{figs/fig_release.pdf}
 \caption{Release of $^{87}$Rb atoms. (a) Distribution of the depth at release $U^*$. Blue and orange: with a magnetic force (gradient 3~T/m), from the Schr\"odinger equation, for atoms in the ground state and with residual excitations. Gray: without a force, for a thermal atom in a harmonic trap. (b) Waiting-time distribution in a simulated experiment of $10^5$ cycles with $M=1000$, $L=10$ and $p=0.96$ (symbols), exact result for the queue with $p_{\rm eff}=0.915$ (solid), and independent escape with time counted in escape events and the closest width, $W/k_BT=14$ (dashed).}
 \label{fig:release}
 \end{figure}
@@ -370,6 +386,22 @@ We then simulated the complete sequence. Atoms are loaded from a dilute stream, 
 
 The clock has to be specified. If each escaped atom is replaced at once and time is counted in escape events, independent escape is also a queue with a probabilistic selection, because the other atoms set the clock. The two mechanisms are then distinguished by the depths: the distribution changes with $W$ under independent escape, while in the ideal queue only the order of the depths matters.
 
+\section*{CRediT authorship contribution statement}
+\textbf{Alexei Vazquez:} Conceptualization, Methodology, Software, Validation, Formal analysis, Investigation, Data curation, Visualization, Writing -- original draft, Writing -- review \& editing.
+
+\section*{Declaration of competing interest}
+The author is an employee of Nodes \& Links Ltd. The author declares no other competing interests.
+
+\section*{Funding}
+Nodes \& Links Ltd provided support in the form of salary for Alexei Vazquez but did not have any additional role in the conceptualization of the study, the analysis, the decision to publish or the preparation of the manuscript.
+
+\section*{Data availability}
+The physical activity data are available from NHANES, and the distributions in Fig.~\ref{fig:fits} from the deposit of Ref.~\cite{chastin2026}. The Enron corpus, the pull requests and the American Time Use Survey are public. The code is available at Ref.~\cite{code}.
+
+\section*{Declaration of generative AI and AI-assisted technologies in the manuscript preparation process}
+During the preparation of this work the author used Claude Opus 5.5 (Anthropic), through Claude Code, in order to assist in the derivation of the equations, the writing of the code, the simulations and data analysis, the preparation of the figures, the literature search, and the drafting of the manuscript. The author defined the question and the argument and directed the work. After using this tool, the author reviewed and edited the content as needed and takes full responsibility for the content of the publication.
+
+\bibliographystyle{elsarticle-num}
 \bibliography{refs}
 
 \end{document}
