@@ -1,37 +1,20 @@
-\documentclass[a4paper,fleqn]{cas-sc}
-\usepackage[numbers,sort&compress]{natbib}
-\hypersetup{allcolors=blue}
-\renewcommand{\topfraction}{0.9}
-\renewcommand{\textfraction}{0.07}
-\renewcommand{\floatpagefraction}{0.85}
+\documentclass[aps,pre,twocolumn,superscriptaddress,floatfix,nofootinbib]{revtex4-2}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\raggedbottom
 \begin{document}
-\let\WriteBookmarks\relax
-\let\printorcid\relax
-\ExplSyntaxOn
-\cs_set:Npn \__first_footerline: { \group_begin: \small \sffamily \__short_authors: :~ { \rmfamily \itshape Preprint~submitted~to~Physica~A } \group_end: }
-\ExplSyntaxOff
 
-\shorttitle{Tests of theories of human dynamics}
-\shortauthors{A. Vazquez}
-
-\title[mode=title]{Tests of theories of human dynamics beyond heavy-tailed distributions}
+\title{Tests of theories of human dynamics beyond heavy-tailed distributions}
 
 \author{Alexei Vazquez}
-\ead{alexei@nodeslinks.com}
-\affiliation{organization={Nodes \& Links Ltd},addressline={Salisbury House, Station Road},city={Cambridge},postcode={CB1 2LA},country={UK}}
+\email{alexei@nodeslinks.com}
+\affiliation{Nodes \& Links Ltd, Salisbury House, Station Road, Cambridge, CB1 2LA, UK}
 
 \begin{abstract}
 The heavy-tailed distributions of human activity have been attributed to priority queues, heterogeneous or changing rates, interactions and the cost of effort, usually from a fit. Several theories fit the same distribution. We show that one physical system, an array of optical traps, has the same power law with and without priorities, and a shared law does not imply a shared mechanism. We replace fits by two tests on which the theories disagree: the division of the sum of two consecutive durations, and the interference between waiting tasks. In physical activity, a fixed rate and a fixed sensitivity to effort per person are excluded. A list of tasks that compete only with each other for one or a few servers is excluded for the review of software and disfavored for e-mail. Time diaries disfavor interactions with independent decisions to stop. Rates that change in time remain compatible with activity, e-mail and software, but their origin is not determined. A claim of mechanism requires data on the tasks that were waiting.
 \end{abstract}
-
-\begin{keywords}
-human dynamics \sep
-heavy-tailed distributions \sep
-priority queues \sep
-heterogeneous rates \sep
-duration dependence \sep
-mechanism identification
-\end{keywords}
 
 \maketitle
 
@@ -41,12 +24,11 @@ Human actions are not evenly distributed in time. The times between consecutive 
 
 The explanations have been supported mostly by fits to the distribution, and contested by other fits \cite{stouffer2005}. Two recent studies follow the same approach. One finds that heterogeneous rates reproduce the distributions for the diffusion of molecules and the activity of e-mail users, and concludes that priorities are not required \cite{moller2026}. The other reports a law for the duration of physical activity and attributes it to limited time and increasing perceived effort \cite{chastin2026}. It sets aside priority queues because their parameters are not measurable, and mixtures of constant rates because they are not plausible psychologically. The alternatives were judged by their plausibility and not compared with the data. The two studies are mutually inconsistent: the second rejects the constant rates on which the first is based.
 
-\begin{figure}
-\centering
+\begin{figure*}
 \includegraphics[width=\textwidth]{figs/fig1.pdf}
 \caption{Several theories fit the same distribution. Symbols: distribution of the duration $t$ of (a) inactive and (b) active bouts in the NHANES hip cohort, from the data deposited with Ref.~\cite{chastin2026}. Lines: least-squares fits on a logarithmic scale of Eq.~(\ref{eq:law}) with the published exponent of this cohort, $\gamma=1.96$; of mixtures of constant rates, with weight $1/\lambda$ between two limits in (a) and a gamma distribution in (b); and of a power law with an exponential cutoff.}
 \label{fig:fits}
-\end{figure}
+\end{figure*}
 
 Which theories are plausible for a given dataset, and which are not? The distribution does not answer this question when several theories reproduce it. We therefore look for quantities on which the theories disagree. Three requirements are imposed. All the relevant theories are considered. A test is applied only if it separates the theories on synthetic data, where the mechanism is known. And more than one theory is allowed to survive.
 
@@ -64,18 +46,18 @@ We consider the theories in Table~\ref{tab:theories}. They are not mutually excl
 \begin{table}[t]
 \caption{Theories of human dynamics and the origin of the broad distribution in each.}
 \label{tab:theories}
-\begin{tabular}{ll}
-\toprule
+\begin{ruledtabular}
+\begin{tabular}{lp{0.62\columnwidth}}
 Theory & Origin of the broad distribution\\
-\midrule
+\colrule
 Priority queue & Order of execution of the tasks in a list \cite{barabasi2005,vazquez2005,cobham1954}\\
 Interaction & Tasks that require the participation of two or more individuals \cite{oliveira2009,vazquez2026}\\
 Fixed rates & Differences between individuals or tasks\\
 Changing rates & Daily cycles and sessions \cite{malmgren2008}, or random changes \cite{moller2026}\\
 Memory & Dependence on the previous events \cite{goh2008,karsai2018}\\
 Effort & Stopping rate that increases with the duration \cite{chastin2026}\\
-\bottomrule
 \end{tabular}
+\end{ruledtabular}
 \end{table}
 
 \textit{Priority queue.} An individual has a list of $L$ tasks with random priorities. The task with the highest priority is executed with probability $p$, and a random task otherwise. A new task takes its place. For $L=2$ the exact solution \cite{vazquez2005} is a mixture of processes of constant rate $\lambda$,
@@ -89,12 +71,11 @@ for $\tau\geq2$, which gives $\alpha=1$ up to a cutoff that diverges when $p\to1
 
 \textit{Rates.} A mixture of constant rates with weight $1/\lambda$ gives $\alpha=1$, whatever the origin of the rates. It follows from Eq.~(\ref{eq:queue}) that a priority queue and a population with heterogeneous rates can have the same distribution.
 
-\begin{figure}
-\centering
+\begin{figure*}
 \includegraphics[width=\textwidth]{figs/fig_traps.pdf}
-\caption{One array of traps, two mechanisms, the same law. (a) Independent escape: the depths are constant and each atom escapes at a rate $\lambda_j$ set by its trap. (b) Priority queue: the depths (gray) are lowered together (black) until one atom is released. The atom in the shallowest occupied trap leaves with probability $p$ and a random one with probability $1-p$. A new atom then lands in a random empty trap. (c) Waiting-time distribution for independent escape, Eq.~(\ref{eq:trap}), for three widths $W$ of the distribution of depths. (d) Waiting-time distribution of the priority queue with $p=0.999$. Lines are exact results and symbols are simulations. For $L=1$ all the waiting times are equal to one cycle. The schematics in (a) and (b) were drawn by code written with the assistance of Claude Opus 5.5 (Anthropic).}
+\caption{One array of traps, two mechanisms, the same law. (a) Independent escape: the depths are constant and each atom escapes at a rate $\lambda_j$ set by its own trap. (b) Priority queue: the depths (gray) are lowered by a common factor (black) until one atom is released, with probability $p$. The atom in the shallowest occupied trap leaves first. With probability $1-p$ a random atom is lost instead by a collision. A new atom then lands in a random empty trap. (c) Waiting-time distribution for independent escape, Eq.~(\ref{eq:trap}), for three widths $W$ of the distribution of depths. (d) Waiting-time distribution of the priority queue with $p=0.999$. Lines are exact results and symbols are simulations. For $L=1$ all the waiting times are equal to one cycle. Adapted from Ref.~\cite{vazquezletter}.}
 \label{fig:traps}
-\end{figure}
+\end{figure*}
 
 \textit{Effort.} In Ref.~\cite{chastin2026} the stopping rate of a bout of activity or inactivity increases with its duration $t$ as $\lambda\gamma t^{\gamma-1}$, with $\gamma>1$, where $\lambda$ is the sensitivity to effort. If $\lambda$ has a gamma distribution of shape $r$ and mean $k$, the probability to continue beyond $t$ is
 \begin{equation}
@@ -115,41 +96,54 @@ Figure~\ref{fig:fits} illustrates the problem with the distributions of one of t
 \section{One physical system, two mechanisms}
 \label{sec:traps}
 
-The times between passages of diffusing molecules under the tip of a microscope have $\alpha\approx1$, which was attributed to heterogeneous hopping rates \cite{moller2026}. For e-mail, a Poisson process with a random rate that changes a few times per day reproduced the distributions of ten users, selected for having $\alpha$ closest to one. It was concluded that priorities are not required in human dynamics, and that $\alpha\approx1$ is a signature of rate heterogeneity in both systems. Molecules have no list of tasks, and the absence of priorities in their diffusion is expected. The question is whether the mechanism of one system can be generalized to another because both have the same law. We answer it with a counterexample: one array of trapped atoms operated in two ways.
+M{\o}ller \textit{et al.}\ \cite{moller2026} found $\alpha\approx1$ for the times between passages of diffusing molecules under the tip of a scanning tunneling microscope. They attributed this apparent scaling, limited in time, to heterogeneous hopping rates. For e-mail, a Poisson process of random rate agreed with the interevent times of ten users, selected for having $\alpha$ closest to one, and they concluded that priorities are not required in human dynamics either. Molecules have no list of tasks, and the absence of priorities in their diffusion is expected. The question is whether a mechanism identified in one system can be generalized to another because both exhibit the same law. We answer it with a counterexample, one array of trapped atoms operated in two ways \cite{vazquezletter}. Both yield $\alpha=1$, but they belong to different classes of dynamics. In one class the waiting time of an atom is set by its own trap. In the other it is set by the other atoms.
 
-\textit{Independent escape.} Consider $M$ optical traps that hold at most one atom each, with depths $U$ uniformly distributed in an interval of width $W$ [Fig.~\ref{fig:traps}(a)]. At temperature $T$ an atom escapes at a rate $\lambda=\nu e^{-(U-U_{\min})/k_BT}$, where $\nu$ is the rate at the smallest depth $U_{\min}$. The density of rates is proportional to $1/\lambda$, and the waiting time until escape has the distribution
+\textit{Independent escape.} Consider an array of $M$ optical tweezers, focused laser beams that hold at most one atom each, with unequal depths [Fig.~\ref{fig:traps}(a)]. An atom at temperature $T$ in a trap of depth $U$ escapes by thermal activation at a rate $\lambda=\nu e^{-(U-U_{\min})/k_BT}$, where $k_B$ is the Boltzmann constant, $U_{\min}$ the smallest depth and $\nu$ the rate at that depth. If the depths are uniform in an interval of width $W$ and the atoms are loaded in random traps, the distribution of rates is proportional to $1/\lambda$. The waiting time $t$ until escape, averaged over loadings, has the distribution
 \begin{equation}
 P(t)=\frac{k_BT}{W}\,\frac{e^{-\nu t\,e^{-W/k_BT}}-e^{-\nu t}}{t}\ .
 \label{eq:trap}
 \end{equation}
-Thus $P(t)\sim t^{-1}$ for $1\ll\nu t\ll e^{W/k_BT}$ [Fig.~\ref{fig:traps}(c)]. This is the mechanism of trap models \cite{bouchaud1992}, and the counterpart of the heterogeneous rates of Ref.~\cite{moller2026}.
+Thus $P(t)\sim t^{-1}$ for $1\ll\nu t\ll e^{W/k_BT}$ [Fig.~\ref{fig:traps}(c)]. This is the known mechanism of trap models \cite{bouchaud1992}, and the counterpart of the heterogeneous rates of Ref.~\cite{moller2026}.
 
-\textit{Priority queue.} In the second mode each cycle starts with $L-1$ atoms, and one atom is loaded in a random empty trap. All depths are then lowered by a common factor until one atom is released, and restored [Fig.~\ref{fig:traps}(b)]. With probability $p$ it is the atom in the shallowest occupied trap. With probability $1-p$ it is a random one, as a result of collisions. The atoms are the tasks and the traps, numbered $j=1,\dots,M$ from the deepest to the shallowest, are the priorities. The waiting time $\tau$ is the number of cycles that an atom remains in the array.
+\textit{Priority queue.} A queue requires a fixed number of atoms and an exit shared by all of them. We number the traps $j=1,\dots,M$ from the deepest to the shallowest. Each cycle starts with $L-1$ atoms, and one atom is loaded in a random empty trap. All depths are then lowered by a common factor until one atom is released, ideally the one in the shallowest occupied trap, and restored [Fig.~\ref{fig:traps}(b)]. Collisions remove a random atom instead in some of the cycles. The atom in the shallowest occupied trap is thus selected with probability $p$ and a random atom with probability $1-p$. The atoms are the tasks and the position $j$ is their priority. The waiting time $\tau$ is the number of cycles that an atom remains in its trap, including the loading cycle.
 
-For $L=2$ let $q=(1-p)/2$. The atom in trap $j$ is removed in a cycle with probability $\lambda_j=q+p(j-1)/(M-1)$. The balance of removals and arrivals gives the probability $r_j$ that the atom that remains is in trap $j$, and
+For $L=2$ one atom remains between cycles. Let $q=(1-p)/2$ and let $r_j$ be the probability that this atom is in trap $j$. It is removed in the next cycle with probability $\lambda_j=q+p(j-1)/(M-1)$. The stationary balance between removals and arrivals gives
 \begin{align}
 r_j&=\frac{Mq(1-q)}{b_j\,b_{j+1}}\ ,\quad b_j=Mq+(j-1)p\ ,\nonumber\\
 P(\tau)&=\sum_{j=1}^{M} r_j\lambda_j^2\,(1-\lambda_j)^{\tau-2}\ ,\quad \tau\geq2\ .
 \label{eq:array}
 \end{align}
-For $M\to\infty$ this is Eq.~(\ref{eq:queue}). For any $L$, let $N_k$ be the number of atoms in the $k$ deepest traps at the start of a cycle, and $m=M-L+1$. In one cycle $N_k$ changes by at most one, with probabilities
+For $M\to\infty$ we recover the exact solution of the priority queue model \cite{vazquez2005}, Eq.~(\ref{eq:queue}), with
+\begin{equation}
+f(\lambda)=\frac{1-p^2}{4p\,\lambda}\ ,\quad q\leq\lambda\leq1-q\ .
+\label{eq:weight}
+\end{equation}
+When $p\to1$, $P(\tau)\sim\tau^{-1}$ up to a cutoff of order $2/(1-p)$.
+
+The solution extends to any $L$. Let $N_k$ be the number of atoms in the $k$ deepest traps at the start of a cycle, and $m=M-L+1$ the number of empty traps. In one cycle $N_k$ changes by at most one, with probabilities
 \begin{align}
 N_k\to N_k+1&:\ \frac{k-N_k}{m}\left[p+(1-p)\frac{L-N_k-1}{L}\right]\ ,\nonumber\\
 N_k\to N_k-1&:\ \frac{m-k+N_k}{m}\,(1-p)\frac{N_k}{L}\ ,
 \label{eq:chain}
 \end{align}
-where the first applies for $N_k<L-1$. The stationary distribution of this chain gives the occupation of the traps, and the analogous chain for the atoms in traps deeper than that of a given atom gives $P(\tau)$. The result is $P(\tau)\sim\tau^{-1}$ up to a cutoff, in agreement with simulations [Fig.~\ref{fig:traps}(d)].
+where the first applies for $N_k<L-1$. The stationary distribution of this birth-death chain gives the occupation of the traps. $P(\tau)$ follows from the analogous chain for the number of atoms in traps deeper than that of a given atom, which is released by the lowering of the depths when all the others are in deeper traps. Similar equations give the distribution of priorities in the original model \cite{anteneodo2009}. The results agree with simulations [Fig.~\ref{fig:traps}(d)].
 
-The atoms, the traps and the law are the same, and the mechanisms are different. In both cases the distribution is a mixture of processes of constant rate with weight $1/\lambda$. Under independent escape this weight is an input, set by the depths. In the queue it is generated by the competition between the atoms. If heterogeneity of rates is understood in a broad sense, which includes the second case, it describes the distribution and does not identify a mechanism. The agreement of a random rate with a set of data does not exclude priorities as its origin, and the law observed in molecules carries no information about the mechanism in humans.
+The competition between atoms is explicit when $p\to1$. The $L-1$ deepest traps are filled, and a loaded atom is removed in the same cycle, $\tau=1$. Rarely, a random removal empties one of the deepest traps. The next loaded atom then remains, until an atom loaded in a deeper trap takes its place. The depth of the remaining atom increases through a sequence of records, as in the mapping of the queue to invasion percolation \cite{gabrielli2007}. A trap $i$ positions above the empty one is visited with probability close to $1/i$ and vacated at a rate proportional to $i$, which gives $P(\tau)\sim\tau^{-1}$. The law extends up to the smaller of $m$ and $L/(1-p)$, the latter set by the random removals. When they are well separated, the atoms in the deepest traps produce a plateau in between [Fig.~\ref{fig:traps}(d), $M=30$].
 
-\textit{Separation of the mechanisms.} The response to the number of atoms separates them. In each cycle of the queue one atom enters and one leaves, and Little's law \cite{little1961} gives
+\textit{Origin of the rates.} In both modes the distribution is a mixture of processes of constant rate with weight $1/\lambda$. Any inverse-time law that is a mixture of exponentials has this weight. The mechanisms differ in its origin. Under independent escape it is an input, set by the depths of the traps. In the queue it is generated by the dynamics: the cycles are identical and $\lambda_j$ is linear in $j$. Heterogeneous rates are therefore not an alternative to priorities, because priorities can generate them. The agreement of e-mail data with a Poisson process of random rate \cite{moller2026} shows that such rates are a sufficient description of the interevent times. It does not exclude priorities as their origin.
+
+\textit{Distinguishing the mechanisms.} The number of atoms separates the two mechanisms in laboratory time. Under independent escape at low filling $P(t)$ does not depend on $L$, and the law is observed with a single atom, averaged over loadings. The simulations of Ref.~\cite{moller2026} have this property: $\alpha\approx1$ is obtained with one molecule. In the queue a single atom is removed in every cycle, and the law disappears. In general, one atom enters and one leaves per cycle, and Little's law \cite{little1961} gives
 \begin{equation}
 \langle\tau\rangle=L
 \label{eq:little}
 \end{equation}
-for $p<1$. The mean waiting time increases with the number of atoms, and for $L=1$ the law disappears. Under independent escape the waiting time does not depend on the other atoms, and the law is observed with a single atom, averaged over loadings. This is also the case of the simulations of Ref.~\cite{moller2026}, where $\alpha\approx1$ is obtained with one molecule. The experiment requires techniques that have been demonstrated separately, and its feasibility is examined in Appendix~\ref{app:traps}.
+for any $p<1$. The mean waiting time in the queue is $L$ cycles, whereas under independent escape it does not depend on $L$.
 
-The test for human activity is the equivalent one: the dependence of the waiting time on the number of tasks that wait. It is developed in Sec.~\ref{sec:interf}.
+The contrast requires the laboratory clock. Let each escaped atom be replaced at once and let time be counted in escape events. The next atom to escape is that of trap $j$ with probability $\lambda_j/\sum_i\lambda_i$, where $\lambda_j$ is now the escape rate and the sum runs over the occupied traps. This is a priority queue with a probabilistic selection, as in the original model \cite{barabasi2005}, and $W/k_BT$ controls how strictly the priorities are followed. The mean is again $L$, and $P(\tau)\sim\tau^{-1}$ up to a cutoff when $W\gg k_BT$ \cite{vazquezletter}. The atoms compete in event time because the other atoms set the clock.
+
+The depths provide the second test, valid for both clocks. Under independent escape the law requires $W\gg k_BT$, and the distribution changes with $W$ [Fig.~\ref{fig:traps}(c)]. In the ideal queue only the order of the depths matters, and $P(\tau)$ is invariant under any change that preserves it. The experiment requires techniques that have been demonstrated separately, and its feasibility is examined in Appendix~\ref{app:traps}.
+
+The inverse-time law is thus common to different classes of dynamics, and the class is identified by the response to the number of atoms and to the depths. The equivalent tests for human activity require the waiting time of each task and the length of the list. Interevent times alone are not sufficient. The dependence of the waiting time on the number of tasks that wait is developed as a test in Sec.~\ref{sec:interf}.
 
 \section{Tests}
 \label{sec:tests}
@@ -218,12 +212,11 @@ With priorities, tasks are delayed by those of higher priority. Let $n_+$ and $n
 
 We measure the interference with the probability $y$ that a task is executed within a time $H$ of its arrival. The relative change of $y$ is $\beta$ per unit of $\ln(1+n)$, and $\beta_\pm$ per additional task of higher or lower priority. They are obtained by linear regression with fixed effects, described in Appendix~\ref{app:est}. The estimates have a positive bias, because a task that is not executed contributes to the $n$ of the following ones in the same period. A rate of execution that changes from day to day has the opposite effect, because tasks accumulate on slow days. The estimates are therefore not compared with zero but with their values in synthetic data that have the same arrivals.
 
-\begin{figure}
-\centering
+\begin{figure*}
 \includegraphics[width=\textwidth]{figs/fig2.pdf}
 \caption{Division of pairs of consecutive durations, Eq.~(\ref{eq:D}). Theories: (a) constant stopping rates, including the priority queue, and (b) stopping rates that increase with effort, with $\gamma=1.86$ and $t^*$ in minutes. The dashed line is the limit $D_0$ of Eq.~(\ref{eq:D0}). Data: (c) active and (d) inactive bouts of adults in NHANES. Filled black symbols are consecutive bouts. The others are obtained after permutations of the bouts of each person within the same day and hour, within the same hour of any day, and without restriction. Error bars are standard deviations from resampling persons. Only bins with sufficient pairs are shown.}
 \label{fig:split}
-\end{figure}
+\end{figure*}
 
 \section{Data}
 \label{sec:data}
@@ -235,8 +228,6 @@ We measure the interference with the probability $y$ that a task is executed wit
 \textit{Pull requests.} A pull request is a proposal to modify a software project, which has to be reviewed by its maintainers. The requests that wait at any time are public. We use the projects sampled from Ref.~\cite{li2025} with sufficient activity: 24\,747 requests opened by humans in 31 projects, from May to September of 2024 and 2025. A request is executed at the first action of a maintainer other than its author. Drafts are excluded. The size of the request, the status of its author and the number of requests of the author earlier in the period are known at its opening, and integrators prioritize with attributes of this type \cite{vanderveen2015}. We combine them in a score that predicts a fast response, fitted on projects different from the one where it is used.
 
 For e-mail and pull requests time is measured in operational hours. The hours of the week are weighted by the average activity of the employee or project, and the weight is one in the 40 most active hours.
-
-\textit{Code.} The code for the analysis, the simulations and the figures was written and run with the assistance of Claude Opus 5.5 (Anthropic), used through Claude Code. The figures are generated by this code from the data and the simulations. The code is available at Ref.~\cite{code}.
 
 \section{Physical activity}
 \label{sec:activity}
@@ -257,12 +248,11 @@ Constant rates drawn anew for each bout, and the priority queue, also approach t
 
 The result for active bouts does not depend on the threshold. With 760 counts $D(s)$ is almost unchanged. With 100 counts, which separates sedentary from any other behavior, it increases more slowly but is not below one. The only values below one, at $s\leq4$~min, differ from it by less than one percent. Merging active bouts separated by one or two minutes does not reduce $D$ below one either.
 
-\begin{figure}
-\centering
+\begin{figure*}
 \includegraphics[width=\textwidth]{figs/fig3.pdf}
 \caption{Interference between waiting tasks. Relative change $\beta$ of the probability of execution within $H$ operational hours, for (a) e-mail and (b),(c) pull requests, and (d) relative change per waiting request of higher ($\beta_+$) and lower ($\beta_-$) score. The data ($\bigcirc$, gray band) are compared with synthetic data that have the same arrivals: independent execution ($\square$), at the observed rates or with an additional common factor that changes daily; open lists with $L_0$ unrecorded tasks ($\triangle$); and closed lists ($\Diamond$), for e-mail with priorities and a fraction $f$ of messages that require a reply. The capacity of each list is the smallest one simulated with a probability of execution equal to or above that of the data, which favors a small interference. Error bars are standard errors clustered by employee or project for the data, and standard deviations between realizations for the synthetic data.}
 \label{fig:interf}
-\end{figure}
+\end{figure*}
 
 \section{E-mail and pull requests}
 \label{sec:lists}
@@ -289,13 +279,13 @@ The variation can be measured without the interference. A common factor correlat
 
 To verify that these conclusions do not depend on the parameters chosen, we scanned the parameters of each theory and compared $y$, $\beta$ and $C_0$ at $H=2$ and 8~h with the data (Appendix~\ref{app:syn}). Independent execution with daily variation is the only theory that follows all of them, for $\sigma\approx0.7$. Closed lists with up to three servers are far from the data for all the parameters. Closed lists with more servers and open lists reproduce $\beta$ at $H=2$~h, but not $y$ and $\beta$ together at $H=8$~h. These discrepancies are of two to four standard errors and depend on the assumed distribution of the service times, and we do not consider them an exclusion.
 
-\begin{table}
+\begin{table*}
 \caption{Status of the theories: excluded ($\times$), compatible ($\checkmark$), or undecided (?) because the data or the test do not have the required information. Closed lists are executed in random order or by priority. The fixed rate and the sensitivity to effort are defined per person for physical activity; the fixed rate is defined per correspondent for e-mail and per request for pull requests. Empty entries were not considered.}
 \label{tab:status}
+\begin{ruledtabular}
 \begin{tabular}{lccccc}
-\toprule
 Theory & Inactive bouts & Active bouts & E-mail & Pull requests & Time diaries\\
-\midrule
+\colrule
 Closed list, one server & ? & ? & disfavored & $\times$ & \\
 Closed list, many servers & & & & ? & \\
 Open list, priorities & ? & ? & $\checkmark$ & disfavored & \\
@@ -304,9 +294,9 @@ Independent execution, changing rates & $\checkmark$ & $\checkmark$ & $\checkmar
 Effort, fixed sensitivity & $\times$ & $\times$ & & & \\
 Effort, sensitivity changing between bouts & $\times$ & $\checkmark$ (small $t^*$) & & & \\
 Interaction, independent stops & ? & ? & ? & ? & disfavored\\
-\bottomrule
 \end{tabular}
-\end{table}
+\end{ruledtabular}
+\end{table*}
 
 \section{Joint activities}
 \label{sec:diaries}
@@ -316,8 +306,7 @@ The datasets above do not record with whom an activity is performed. The America
 In the model of interacting individuals \cite{oliveira2009} a joint activity continues only while both select it. It stops when either stops, and is therefore shorter than the same activity performed alone. In simulations the mean duration of the common task is reduced by a factor of two or more for all the parameters considered (Appendix~\ref{app:syn}). We test this prediction with participants that report the same activity twice in the day, once alone and once with others. The comparison is within the same person, day and type of activity.
 
 \begin{figure}
-\centering
-\includegraphics[width=3.4in]{figs/fig_diaries.pdf}
+\includegraphics[width=\columnwidth]{figs/fig_diaries.pdf}
 \caption{Duration of joint activities. Mean logarithm of the ratio between the durations of the same activity performed with others and alone, by the same person on the same day. Filled symbols include all joint activities and empty symbols those without children. Standard errors are smaller than the symbols in most cases. The band is the range of the logarithm of the ratio of mean durations for an interacting pair and for a single individual, for the parameters in Appendix~\ref{app:syn}.}
 \label{fig:diaries}
 \end{figure}
@@ -341,8 +330,17 @@ The scientific method requires that a hypothesis is confronted with its alternat
 
 Heavy-tailed distributions are the observation to be explained and not evidence for the explanation. The two tests introduced here separate theories with the same distribution. They exclude fixed rates and fixed sensitivities to effort in physical activity, and closed lists with one or a few servers in the review of software. They disfavor closed lists in e-mail. Time diaries disfavor interactions in which each individual decides independently when to stop. The tests do not single out one mechanism in any of the datasets. Claims of a unique mechanism of human dynamics, based on priorities, on rates or on effort, are at present not justified by data of this type.
 
+\begin{acknowledgments}
+Nodes \& Links Ltd provided support in the form of salary for Alexei Vazquez but did not have any additional role in the conceptualization of the study, the analysis, the decision to publish or the preparation of the manuscript.
+\end{acknowledgments}
+
+\section*{AI Use Disclosure}
+Claude Opus 5.5 (Anthropic), used through Claude Code, assisted in the derivation of the equations, the writing of the code, the simulations and data analysis, the preparation of the figures, the literature search, and the drafting of the manuscript. The author defined the question and the argument, directed the work, and takes full responsibility for the content.
+
+\section*{Data availability}
+The physical activity data are available from NHANES, and the distributions in Fig.~\ref{fig:fits} from the deposit of Ref.~\cite{chastin2026}. The Enron corpus, the pull requests and the American Time Use Survey are public. The code is available at Ref.~\cite{code}.
+
 \appendix
-\makeatletter\renewcommand{\@seccntformat}[1]{Appendix~\csname the#1\endcsname.\enspace}\makeatother
 
 \section{Estimation of the interference}
 \label{app:est}
@@ -372,36 +370,17 @@ The scan for pull requests covers $\sigma$ from 0 to 1 for independent execution
 \label{app:traps}
 
 \begin{figure}
-\centering
-\includegraphics[width=3.4in]{figs/fig_release.pdf}
-\caption{Release of $^{87}$Rb atoms. (a) Distribution of the depth at release $U^*$. Blue and orange: with a magnetic force (gradient 3~T/m), from the Schr\"odinger equation, for atoms in the ground state and with residual excitations. Gray: without a force, for a thermal atom in a harmonic trap. (b) Waiting-time distribution in a simulated experiment of $10^5$ cycles with $M=1000$, $L=10$ and $p=0.96$ (symbols), exact result for the queue with $p_{\rm eff}=0.915$ (solid), and independent escape with time counted in escape events and the closest width, $W/k_BT=14$ (dashed).}
+\includegraphics[width=\columnwidth]{figs/fig_release.pdf}
+\caption{Release of $^{87}$Rb atoms. (a) Distribution of the depth at release $U^*$. Blue and orange: with a magnetic force (gradient 3~T/m), from the Schr\"odinger equation, for atoms in the ground state and with residual excitations. Gray: without a force, for a thermal atom in a harmonic trap. (b) Waiting-time distribution in a simulated experiment of $10^5$ cycles with $M=1000$, $L=10$ and $p=0.96$ (symbols), exact result for the queue with $p_{\rm eff}=0.915$ (solid), and independent escape with time counted in escape events and the closest width, $W/k_BT=14$ (dashed). From Ref.~\cite{vazquezletter}.}
 \label{fig:release}
 \end{figure}
 
-The queue requires that the shallowest occupied trap releases its atom first. An atom leaves when its trap, of initial depth $U$, is lowered to a depth $U^*=sU$. Let $\sigma_s$ be the standard deviation of $\ln s$ at fixed $U$, and $\Delta$ the difference of $\langle\ln s\rangle$ between the shallowest and the deepest traps. The number of traps that can be told apart is $M_{\rm eff}=\Delta/\sigma_s$. For a thermal atom in a harmonic trap lowered slowly, $\sigma_s=1.26$, and depths that span a factor of ten give only $M_{\rm eff}\approx4$.
+We summarize the calculations of Ref.~\cite{vazquezletter}. The queue requires that the shallowest occupied trap releases its atom first. An atom leaves when its trap, of initial depth $U$, is lowered to a depth $U^*=sU$. Let $\sigma_s$ be the standard deviation of $\ln s$ at fixed $U$, and $\Delta$ the difference of $\langle\ln s\rangle$ between the shallowest and the deepest traps. The number of traps that can be told apart is $M_{\rm eff}=\Delta/\sigma_s$. For a thermal atom in a harmonic trap lowered slowly, $\sigma_s=1.26$, and depths that span a factor of ten give only $M_{\rm eff}\approx4$.
 
 A uniform force perpendicular to the beams restores the order, because every trap then releases its atom at the same depth. We solved the time-dependent Schr\"odinger equation for one atom in three dimensions, with a beam waist of 0.8~$\mu$m, a wavelength of 0.85~$\mu$m and a depth that decreases by ten $e$-folds per second. For $^{87}$Rb in the ground state gravity alone gives $M_{\rm eff}=26$, and a magnetic-field gradient of 3~T/m gives $M_{\rm eff}=60$ [Fig.~\ref{fig:release}(a)].
 
 We then simulated the complete sequence. Atoms are loaded from a dilute stream, with at most one atom per trap \cite{schlosser2001}. They are lost by collisions with the background gas, at a rate nearly independent of the depth \cite{stewart2022}, with probability 0.003 per cycle and atom. The depths are lowered until an image shows that an atom is missing. The waiting times follow the exact solution with an effective probability $p_{\rm eff}=0.915$, the only fitted parameter [Fig.~\ref{fig:release}(b)]. The imperfect order of release is absorbed in $p_{\rm eff}$. The release of single atoms by lowering the depth \cite{tuchendler2008} and ordered release by a force \cite{serwane2011,jain2026} have been demonstrated.
 
-The clock has to be specified. If each escaped atom is replaced at once and time is counted in escape events, independent escape is also a queue with a probabilistic selection, because the other atoms set the clock. The two mechanisms are then distinguished by the depths: the distribution changes with $W$ under independent escape, while in the ideal queue only the order of the depths matters.
-
-\section*{CRediT authorship contribution statement}
-\textbf{Alexei Vazquez:} Conceptualization, Methodology, Software, Validation, Formal analysis, Investigation, Data curation, Visualization, Writing -- original draft, Writing -- review \& editing.
-
-\section*{Declaration of competing interest}
-The author is an employee of Nodes \& Links Ltd. The author declares no other competing interests.
-
-\section*{Funding}
-Nodes \& Links Ltd provided support in the form of salary for Alexei Vazquez but did not have any additional role in the conceptualization of the study, the analysis, the decision to publish or the preparation of the manuscript.
-
-\section*{Data availability}
-The physical activity data are available from NHANES, and the distributions in Fig.~\ref{fig:fits} from the deposit of Ref.~\cite{chastin2026}. The Enron corpus, the pull requests and the American Time Use Survey are public. The code is available at Ref.~\cite{code}.
-
-\section*{Declaration of generative AI and AI-assisted technologies in the manuscript preparation process}
-During the preparation of this work the author used Claude Opus 5.5 (Anthropic), through Claude Code, in order to assist in the derivation of the equations, the writing of the code, the simulations and data analysis, the preparation of the figures, the literature search, and the drafting of the manuscript. The author defined the question and the argument and directed the work. After using this tool, the author reviewed and edited the content as needed and takes full responsibility for the content of the publication.
-
-\bibliographystyle{elsarticle-num}
 \bibliography{refs}
 
 \end{document}
